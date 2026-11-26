@@ -2,7 +2,11 @@
 <html lang="el">
 <head>
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
-<meta content="#cfe5ff" name="theme-color"/><title>Βοηθός Φαρμακείου</title>
+<meta content="#cfe5ff" name="theme-color"/><title>Βοηθός Φαρμακείου</title><link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="PharmaFani">
 <style>
 :root{color-scheme:light;--bg:#e8f0fb;--card:#ffffff;--ink:#202536;--muted:#687086;--line:#d7e2f1;--shadow:0 8px 24px #304b7020}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 4% 4%,#8bdcff 0,transparent 31%),radial-gradient(ellipse at 96% 12%,#f3b6e7 0,transparent 33%),radial-gradient(ellipse at 78% 72%,#b6a7ff 0,transparent 35%),radial-gradient(ellipse at 18% 92%,#9be8cb 0,transparent 36%),linear-gradient(135deg,#f4f9ff 0%,#fff4fb 48%,#effff8 100%);background-attachment:fixed;color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}header{padding:25px 16px 18px;text-align:center;background:linear-gradient(120deg,#cfe5ff 0%,#ead9fa 48%,#d4f0e5 100%)}header h1{font-size:clamp(1.35rem,4vw,2rem);margin:0 0 5px}header p{margin:0;color:#59647a}.wrap{max-width:980px;margin:auto;padding:18px 16px 28px;position:relative}.search{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:13px;font:inherit;background:var(--card);outline:none;margin-bottom:14px}.search:focus{border-color:#688fc7;box-shadow:0 0 0 3px #688fc722}.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:13px}.category{--c:#477fae;--soft:#e8f3fb;background:var(--card);border:1px solid color-mix(in srgb,var(--c) 40%,white);border-radius:15px;overflow:hidden;box-shadow:var(--shadow)}.category h2{margin:0;padding:11px 14px;background:var(--c);color:white;font-size:1.02rem}.items{padding:8px}.medicine{border-bottom:1px solid var(--line)}.medicine:last-child{border:0}.med-head{width:100%;border:0;background:transparent;color:var(--ink);font:inherit;text-align:left;padding:10px 8px;display:flex;justify-content:space-between;gap:8px;cursor:pointer}.med-head strong{font-weight:700}.med-head span{color:var(--muted);font-size:12px}.details{display:none;margin:0 8px 10px;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:14px}.medicine.open .details{display:block}.details p{margin:4px 0}.details b{color:var(--ink)}.empty{display:none;text-align:center;color:var(--muted);padding:22px}.notice{margin:16px 0 8px;padding:12px 14px;background:#fff8e8;border:1px solid #f1dfb2;border-radius:12px;color:#5d4b20;font-size:13px}.footer{text-align:center;color:#ffffff;font-size:14px;font-weight:800;letter-spacing:.03em;padding:12px 20px;margin:18px auto 8px;width:fit-content;max-width:100%;border-radius:999px;background:linear-gradient(100deg,#287fbd 0%,#8b55c8 52%,#159b83 100%);box-shadow:0 5px 18px #596caa40;text-shadow:0 1px 2px #26385c66}.footer:hover{filter:saturate(1.15);transform:translateY(-1px)}body.dark .footer{background:linear-gradient(100deg,#235b91 0%,#68418f 52%,#146e62 100%);color:#fff;box-shadow:0 5px 18px #0006}.hidden{display:none!important} @media(max-width:520px){.wrap{padding:12px}.categories{grid-template-columns:1fr}header{padding:20px 12px}}
@@ -163,5 +167,12 @@ body.dark .search::placeholder{color:#aab8cc}
    empty.style.display=visible?'none':'block';
  });
 })();
+</script><script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js')
+      .catch(error => console.error('Service Worker:', error));
+  });
+}
 </script>
 </body></html>
