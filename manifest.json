@@ -1,0 +1,26 @@
+﻿{
+  "id": "./",
+  "name": "PharmaFani – Βοηθός Φαρμακείου",
+  "short_name": "PharmaFani",
+  "description": "Ο προσωπικός σου οδηγός φαρμακείου",
+  "lang": "el",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e8f0fb",
+  "theme_color": "#cfe5ff",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
